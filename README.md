@@ -2,7 +2,7 @@
 
 ## A ledger core for persistent characters, and a Tavern to test it in
 
-*Status: v0.2 scaffold. Architecture, research program, and documents only. No runnable code yet. Every claim below is labeled by tier, and none is above Tier 2. **Start with `STATUS.md`** — where the bench stands and what comes next.*
+*Status: v0.2 scaffold. Architecture, research program, and documents only. No runnable code yet. Every claim below is labeled by tier, and none is above Tier 2. **New to this? Read [`START-HERE.md`](START-HERE.md) first.** Then `STATUS.md` — where the bench stands and what comes next.*
 
 ---
 
