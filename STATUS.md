@@ -17,6 +17,7 @@ Nothing has been run. Everything in the repository is architecture, research des
 | `docs/foundry-research-program-v0.5.md` | v0.5 | The research program: every mechanism, every test, the experiment ladder, the citations |
 | `docs/architecture-v0.2.md` | v0.2 | The core: three tiers, the promotion gate, scope, the action bus |
 | `docs/beezle-protagonist-agent-v0.3.md` | v0.3 | Beezle as the player's agent; collapse and expand; optional for the first Tavern |
+| `docs/minecraft-bridge-v0.1.md` | v0.1 | Best guess at how Minecraft feeds the ledger and how characters act back; after the text Tavern |
 | `docs/cold-drop/PROTOCOL.md` | v0.1 | How to run a review that measures reading, not agreement |
 | `reviews/README.md` | v0.1 | Policy for what other models said: kept, never counted |
 
